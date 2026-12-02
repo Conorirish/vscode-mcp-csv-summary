@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "csv-summary": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": [
+        "${workspaceFolder}/server.py"
+      ]
+    }
+  }
+}

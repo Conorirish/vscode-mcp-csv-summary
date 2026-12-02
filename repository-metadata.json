@@ -1,0 +1,14 @@
+{
+  "slug": "vscode-mcp-csv-summary",
+  "owner": "Conorirish",
+  "title": "How to Add a Read-Only CSV Summary MCP Tool to VS Code",
+  "mode": "integration",
+  "topics": [
+    "mcp",
+    "vscode",
+    "python",
+    "csv",
+    "stdio"
+  ],
+  "status": "draft"
+}
